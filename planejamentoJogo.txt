@@ -1,0 +1,130 @@
+Planejamento — Jogo
+
+Atributos das Torres
+
+- Pontos de vida;
+- Distância de alcance;
+- Dano do projétil;
+- Velocidade do projétil;
+- Velocidade de ataque;
+- Preço.
+
+Atributos dos Inimigos
+
+- Pontos de vida;
+- Velocidade de movimento;
+- Dano do projétil;
+- Distância de alcance;
+- Velocidade do projétil;
+- Velocidade de ataque;
+- Recompensa.
+
+Fases
+
+Fase 1 — Jardim
+Torres:
+- Boneco de neve;
+- Soprador de folhas.
+
+Inimigos:
+- Grandalhão;
+- Atirador.
+
+Fase 2 — Cozinha
+Torres:
+- 0;
+- Rena.
+
+Inimigos:
+- Quebra-nozes;
+- Duende.
+
+Fase 3 — Sala
+Torres:
+- Presente armadilha;
+- Casa de gengibre.
+
+Inimigos:
+- Cavaleiro;
+- Teddy Bear.
+
+Atributos das Torres
+
+Boneco de neve
+- Pontos de vida: 100 HP;
+- Distância de alcance: 250 px;
+- Dano do projétil: 20;
+- Velocidade do projétil: 500 px/s;
+- Velocidade de ataque: 1 ataque/s;
+- Preço: 100 moedas.
+
+Soprador de folhas
+- Pontos de vida: 80 HP;
+- Distância de alcance: 100 px;
+- Dano do projétil: 0;
+- Velocidade do projétil: 1000 px/s;
+- Velocidade de ataque: 60 ataques/s;
+- Preço: 150 moedas.
+
+Rena
+- Pontos de vida: 200 HP;
+- Distância de alcance: 50 px;
+- Dano do projétil: 30;
+- Velocidade do projétil: 1000 px/s;
+- Velocidade de ataque: 0,5 ataque/s;
+- Preço: 200 moedas.
+
+Presente armadilha
+- Pontos de vida: 0 HP;
+- Distância de alcance: 0 px;
+- Dano do projétil: 50;
+- Velocidade do projétil: 1000 px/s;
+- Velocidade de ataque: 0 ataques/s;
+- Preço: 250 moedas.
+
+Atributos dos Inimigos
+
+Grandalhão
+- Pontos de vida: 200 HP;
+- Distância de alcance: 0 px;
+- Dano do projétil: 30;
+- Velocidade do projétil: 1000 px/s;
+- Velocidade de ataque: 3 ataques/s;
+- Velocidade de movimento: 3 px/s;
+- Recompensa: 2 moedas.
+
+Atirador
+- Pontos de vida: 50 HP;
+- Distância de alcance: 80 px;
+- Dano do projétil: 100 px;
+- Velocidade do projétil: 300 px/s;
+- Velocidade de ataque: 1 ataque/s;
+- Velocidade de movimento:
+- Recompensa:
+
+Biscoito de gengibre
+- Pontos de vida:
+- Distância de alcance:
+- Dano do projétil:
+- Velocidade do projétil:
+- Velocidade de ataque:
+- Velocidade de movimento:
+- Recompensa:
+
+Duende
+- Pontos de vida:
+- Distância de alcance:
+- Dano do projétil:
+- Velocidade do projétil:
+- Velocidade de ataque:
+- Velocidade de movimento:
+- Recompensa:
+
+Soldadinho de chumbo
+- Pontos de vida:
+- Distância de alcance:
+- Dano do projétil:
+- Velocidade do projétil:
+- Velocidade de ataque:
+- Velocidade de movimento:
+- Recompensa:
